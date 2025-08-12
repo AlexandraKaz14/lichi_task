@@ -1,0 +1,8 @@
+router/vendor
+.idea
+/router/.phpunit.result.cache
+/router/tmp/
+/fibonacci/vendor/
+/fibonacci/composer.lock
+/router/composer.lock
+/fibonacci/.phpunit.result.cache

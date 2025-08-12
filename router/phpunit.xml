@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="tests/bootstrap.php"
+         colors="true"
+         convertErrorsToExceptions="true"
+         convertNoticesToExceptions="true"
+         convertWarningsToExceptions="true"
+         stopOnFailure="false">
+    <testsuites>
+        <testsuite name="Router Tests">
+            <directory suffix="Test.php">tests/Router</directory>
+        </testsuite>
+        <testsuite name="RateLimit Tests">
+            <directory suffix="Test.php">tests/RateLimit</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>

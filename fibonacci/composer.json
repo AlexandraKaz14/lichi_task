@@ -1,0 +1,8 @@
+{
+  "autoload": {
+    "files": ["src/FibonacciSum.php"]
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.5"
+  }
+}
