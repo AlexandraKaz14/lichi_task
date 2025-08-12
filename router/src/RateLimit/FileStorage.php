@@ -45,7 +45,6 @@ class FileStorage implements StorageInterface
         $now = time();
         $data[] = $now;
 
-        // Удаляем старые записи
         $data = array_filter($data, fn($t) => $now - $t <= $window);
 
         file_put_contents($file, json_encode($data));
